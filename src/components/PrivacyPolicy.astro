@@ -15,7 +15,7 @@ const CONTACT_EMAIL = 'doobagames@gmail.com';
 			<h1 class="mt-4 mb-2 text-4xl sm:text-5xl font-bold tracking-tight text-[rgb(0,244,253)] drop-shadow-[0_0_10px_rgba(0,244,253,0.9)]">
 				Rift Jumpers Privacy Policy
 			</h1>
-			<p class="text-white/80">Effective October 31, 2026</p>
+			<p class="text-white/80">Effective December 30, 2026</p>
 		</header>
 
 		<article class="policy relative border-2 rounded-lg border-teal-400/30 bg-black/90 text-white px-6 py-8 sm:px-10">
@@ -27,7 +27,9 @@ const CONTACT_EMAIL = 'doobagames@gmail.com';
 			<h2 id="in-short">In short</h2>
 			<ul>
 				<li>Single player needs no account. Until you play online, your progress stays on your device.</li>
-				<li>Playing online gives you an account. If you have none, the game makes a guest account for you. We keep its username, stats and accolades so online play, leaderboards and player cards work.</li>
+				<li>Playing online gives you an account. If you have none, the game makes a guest account for you. We keep its username, stats, accolades and shop items so online play, leaderboards and player cards work.</li>
+				<li>With a full account you can add friends. We keep your friends list, and your friends can see when you are playing.</li>
+				<li>Notifications are off until you turn them on. If you do, Google or Apple delivers them to your phone.</li>
 				<li>Feedback you send from the game reaches us with your message and details about your device and where you were in the game.</li>
 				<li>No ads, no analytics or tracking tools, no advertising ID. We do not sell your data or share it for advertising.</li>
 				<li>You can delete your account and its data in the game at any time, or by emailing us.</li>
@@ -58,6 +60,7 @@ const CONTACT_EMAIL = 'doobagames@gmail.com';
 			<ul>
 				<li>a user ID and your username;</li>
 				<li>your single-player and multiplayer stats, your accolades, and the accolade shown on your player card;</li>
+				<li>your payload balance, and the shop items you own and have equipped;</li>
 				<li>a sign-in credential for your device, with its install ID, its platform (Android or iOS) and when it was last used. When you log out, we revoke your device's credential, so it can no longer sign in; the account's other devices stay signed in.</li>
 			</ul>
 			<p>If you choose to create a full account, we also store:</p>
@@ -67,7 +70,31 @@ const CONTACT_EMAIL = 'doobagames@gmail.com';
 			</ul>
 			<p>
 				Other players see your username in matches and on your player card. Full accounts also appear by username on the
-				leaderboards; guest accounts never do. The game has no text or voice chat.
+				leaderboards; guest accounts never do. Players can send each other ready-made emotes during a match; the game has
+				no text or voice chat.
+			</p>
+
+			<h3>Friends, blocks and invites</h3>
+			<p>With a full account you can add other players as friends. We store:</p>
+			<ul>
+				<li>your friends and friend requests: which two accounts, who asked, and when. Removing a friend, or declining or cancelling a request, deletes it;</li>
+				<li>the players you mute or block (guest accounts can do this too), and when. We do not tell them. Unmuting or unblocking deletes it;</li>
+				<li>the invite links you make: the link's ID, your account and when it expires. Anyone with a working link can see your username.</li>
+			</ul>
+			<p>
+				Your friends can see whether you are online, in a lobby or in a match, and what kind of lobby or match it is.
+				Players in a party with you can see whether you are online, in a lobby or in a match, even if they are not your
+				friends. We keep this, your party and the invites you send inside the game only in our servers' memory, while they
+				are in use.
+			</p>
+
+			<h3>Notifications</h3>
+			<p>
+				Notifications are off until you turn them on. You can turn them off again at any time in the game's options or in
+				your phone's settings. If you turn them on, we store a notification address for your device with its sign-in
+				details. It is an ID that Google (on Android) or Apple (on iPhone) makes for this installation of the game, so that
+				a notification can reach it. We use it only to tell you when a friend invites you to play, and the notification
+				says which friend it was.
 			</p>
 
 			<h3>Feedback</h3>
@@ -88,7 +115,8 @@ const CONTACT_EMAIL = 'doobagames@gmail.com';
 
 			<h2 id="why-we-use-it">Why we use it</h2>
 			<ul>
-				<li>To run the game's online features: signing in, matchmaking, the queue, match results, stats, leaderboards and player cards.</li>
+				<li>To run the game's online features: signing in, matchmaking, the queue, match results, stats, leaderboards, player cards, the shop, friends, parties and invites.</li>
+				<li>To tell you when a friend invites you to play, if you turn notifications on.</li>
 				<li>To keep the service secure: limiting abuse and protecting accounts.</li>
 				<li>To fix and improve the game: reading feedback, with the device and game details that help us reproduce a problem.</li>
 			</ul>
@@ -98,12 +126,17 @@ const CONTACT_EMAIL = 'doobagames@gmail.com';
 			<ul>
 				<li><strong>Amazon Web Services (AWS)</strong> hosts our servers and database, in the United States.</li>
 				<li><strong>Google Sheets</strong> receives a copy of each feedback entry so we can read it: the message, tags, your username, and the device and game details. Never your IP address or install ID.</li>
+				<li><strong>Google Firebase Cloud Messaging</strong> delivers notifications to Android phones, only if you turn them on. It receives your device's notification address and the notification itself, and may process them outside the United States.</li>
+				<li><strong>Apple Push Notification service</strong> does the same for iPhones, only if you turn them on.</li>
 			</ul>
-			<p>Both handle data only on our behalf. We do not share your data with anyone else.</p>
+			<p>
+				They handle this data only to provide these services to us and to you. We do not share your data with anyone
+				else.
+			</p>
 
 			<h2 id="security">Security</h2>
 			<p>
-				Sign-in, accounts, stats, settings and feedback travel over encrypted connections (HTTPS). Live gameplay during a
+				Sign-in, accounts, stats, friends, settings and feedback travel over encrypted connections (HTTPS). Live gameplay during a
 				match is sent over an unencrypted connection: it carries your user ID, your username and the match's gameplay. Your
 				email address and password never travel over it.
 			</p>
@@ -112,6 +145,9 @@ const CONTACT_EMAIL = 'doobagames@gmail.com';
 			<ul>
 				<li><strong>Guest accounts</strong> are deleted automatically, with everything listed under "Online play", after 7 days without play.</li>
 				<li><strong>Full accounts</strong> are kept until you delete them.</li>
+				<li><strong>Friends, mutes and blocks</strong> are kept until you remove them, or until either account is deleted.</li>
+				<li><strong>Invite links</strong> stop working after 24 hours, and we then delete them.</li>
+				<li><strong>Notification addresses</strong> are deleted from our servers when you turn notifications off in the game, log out or delete your account, or when Google or Apple tells us the address no longer works. On Android, the game then also asks Google to delete its copy, which can take Google up to 180 days.</li>
 				<li><strong>Feedback</strong> is kept to help us fix the game. When an account is deleted, feedback it sent is kept with nothing that identifies you: the user ID, username and install ID are removed, and the username is removed from the Google Sheets copy. Feedback sent while signed out carries no username or user ID, only the install ID.</li>
 				<li><strong>Sign-in credentials</strong> are kept until the account is deleted. One revoked at logout is kept as revoked and can never sign in again.</li>
 				<li><strong>Server logs:</strong> our game servers' logs are deleted after 7 days, and our game service's own logs after at most 15 days.</li>
@@ -122,8 +158,9 @@ const CONTACT_EMAIL = 'doobagames@gmail.com';
 			<p>
 				<strong>In the game:</strong> on the main menu, tap the account button (the person icon, top left), then
 				DELETE ACCOUNT (a guest account shows DELETE GUEST). Confirm with your password (a guest needs none) and tap DELETE.
-				This permanently deletes your account, your stats, accolades, leaderboard entries and sign-in credentials, and
-				removes your identity from any feedback you sent. It also clears your saved progress on that device. It cannot be
+				This permanently deletes your account, your stats, accolades, shop items, friends list, mutes and blocks, invite
+				links, leaderboard entries, sign-in credentials and notification addresses, and removes your identity from any
+				feedback you sent. It also clears your saved progress on that device. It cannot be
 				undone.
 			</p>
 			<p>
